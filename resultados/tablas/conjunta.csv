@@ -1,0 +1,10 @@
+﻿x,y,n,p_xy,p_x_dado_y,tipo_alerta
+operativo,verde,509,0.509,0.8914185639229422,correcta
+operativo,amarillo,79,0.079,0.22965116279069767,falso positivo
+operativo,rojo,0,0.0,0.0,falso positivo
+degradado,verde,62,0.062,0.1085814360770578,falso negativo
+degradado,amarillo,257,0.257,0.747093023255814,correcta
+degradado,rojo,14,0.014,0.16470588235294117,falso positivo
+no_disponible,verde,0,0.0,0.0,falso negativo
+no_disponible,amarillo,8,0.008,0.023255813953488372,falso negativo
+no_disponible,rojo,71,0.071,0.8352941176470589,correcta
