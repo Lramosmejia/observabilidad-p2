@@ -1,0 +1,6 @@
+PARIDAD (M1)
+trama      0100100010100000
+enviada    010010000101000000 (18 bits)
+sin error []: 010010000101000000 bytes con falla: []
+1 bit [1]: 110010000101000000 bytes con falla: [1]
+2 bits, mismo byte [1, 2]: 100010000101000000 bytes con falla: []

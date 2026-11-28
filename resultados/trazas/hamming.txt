@@ -1,0 +1,21 @@
+HAMMING (7,4)
+datos D1..D4  0100
+P1 = posiciones (3, 5, 7): 0 XOR 1 XOR 0 = 1
+P2 = posiciones (3, 6, 7): 0 XOR 0 XOR 0 = 0
+P4 = posiciones (5, 6, 7): 1 XOR 0 XOR 0 = 1
+palabra       1001100
+
+alterado recibida S1 S2 S4 S4S2S1 posicion corregida datos
+[]       1001100  0  0  0  000    0        1001100   0100 correcto
+[1]      0001100  1  0  0  001    1        1001100   0100 correcto
+[2]      1101100  0  1  0  010    2        1001100   0100 correcto
+[3]      1011100  1  1  0  011    3        1001100   0100 correcto
+[4]      1000100  0  0  1  100    4        1001100   0100 correcto
+[5]      1001000  1  0  1  101    5        1001100   0100 correcto
+[6]      1001110  0  1  1  110    6        1001100   0100 correcto
+[7]      1001101  1  1  1  111    7        1001100   0100 correcto
+[1, 2]   0101100  1  1  0  011    3        0111100   1100 INCORRECTO
+[3, 5]   1011000  0  1  1  110    6        1011010   1010 INCORRECTO
+
+M3 (28 bits) 1001100111000010110100000000
+M4 (42 bits) 100110011100001011010000000000110011011010

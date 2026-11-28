@@ -1,0 +1,4 @@
+TRES TRAMAS DE EJEMPLO
+id    1 operativo      api-autenticacion  0000010010000000  M1: 000001001100000001
+id    2 degradado      api-pagos          0100100010100000  M1: 010010000101000000
+id   23 no_disponible  api-pagos          1000101100110111  M1: 100010110001101111
