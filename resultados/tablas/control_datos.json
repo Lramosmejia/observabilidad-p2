@@ -1,0 +1,17 @@
+{
+  "filas": 1000,
+  "valores_faltantes": 0,
+  "ids_duplicados": 0,
+  "conteo_x": {
+    "operativo": 588,
+    "degradado": 333,
+    "no_disponible": 79
+  },
+  "conteo_y": {
+    "verde": 571,
+    "amarillo": 344,
+    "rojo": 85
+  },
+  "falsos_positivos": 93,
+  "falsos_negativos": 70
+}

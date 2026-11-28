@@ -1,0 +1,14 @@
+﻿campo,descripcion
+id,Número único del registro
+muestra,"Número de muestreo del servicio, desde 0"
+servicio_id,Identificador del servicio (4 bits)
+servicio,Nombre ficticio del servicio
+secuencia,Muestra módulo 16
+latencia_ms,"Latencia real simulada, en milisegundos"
+error_pct,Porcentaje real simulado de errores
+latencia_obs_ms,"Latencia vista por el monitor, con ruido"
+error_obs_pct,"Porcentaje de errores visto por el monitor, con ruido"
+x,"Estado real: operativo, degradado o no_disponible"
+y,"Alerta del monitor: verde, amarillo o rojo"
+valor_latencia,Latencia real discretizada (0 a 63)
+trama,Trama de 16 bits
