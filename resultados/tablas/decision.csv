@@ -1,0 +1,13 @@
+﻿escenario,ber,primero_integridad,primero_entrega
+base,0.001,M3,M3
+base,0.01,M4,M3
+base,0.03,M4,M3
+base,0.05,M4,M3
+otras_ber,0.002,M3,M3
+otras_ber,0.005,M4,M4
+otras_ber,0.02,M4,M3
+otras_ber,0.1,M4,M3
+mas_incidentes,0.001,M3,M3
+mas_incidentes,0.01,M4,M3
+mas_incidentes,0.03,M4,M3
+mas_incidentes,0.05,M4,M3

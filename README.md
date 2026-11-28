@@ -68,3 +68,7 @@ ruido del monitor y valores de BER. La semilla del canal de cada BER es
 - La latencia se satura en el valor 63 (3150 ms o más).
 - Cero errores en una muestra no garantiza cero errores en general.
 - No es un sistema de producción.
+
+## Análisis de sensibilidad
+
+`python -m observabilidad.analisis`

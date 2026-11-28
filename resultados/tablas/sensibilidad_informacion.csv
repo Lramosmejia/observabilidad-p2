@@ -1,0 +1,4 @@
+﻿escenario,H(X),H(X|Y),I(X;Y),falsos_positivos,falsos_negativos
+base,1.268045,0.657054,0.610991,93,70
+otras_ber,1.268045,0.657054,0.610991,93,70
+mas_incidentes,1.543854,0.575766,0.968088,77,52

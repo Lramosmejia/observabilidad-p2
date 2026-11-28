@@ -1,0 +1,66 @@
+RECORRIDO DE EXTREMO A EXTREMO
+1. Medición   id 23, api-pagos, latencia 2562.5 ms, errores 79.2 %
+2. Estado X   no_disponible
+3. Monitor    latencia 2794.0 ms, errores 78.8 % -> alerta Y rojo
+4. Trama      1000101100110111 = {'estado': 'no_disponible', 'servicio_id': 2, 'valor': 51, 'secuencia': 7}
+5. Protección, canal y receptor
+  M0 sin_error posiciones []
+     enviada  1000101100110111
+     recibida 1000101100110111
+     aceptada: estado entregado no_disponible, dato igual al original
+  M0 un_bit posiciones [1]
+     enviada  1000101100110111
+     recibida 0000101100110111
+     aceptada: estado entregado operativo, dato DISTINTO al original
+  M0 dos_bits_mismo_bloque posiciones [1, 2]
+     enviada  1000101100110111
+     recibida 0100101100110111
+     aceptada: estado entregado degradado, dato DISTINTO al original
+  M1 sin_error posiciones []
+     enviada  100010110001101111
+     recibida 100010110001101111
+     aceptada: estado entregado no_disponible, dato igual al original
+  M1 un_bit posiciones [1]
+     enviada  100010110001101111
+     recibida 000010110001101111
+     descartada: ALERTA DE CORRUPCION, no se entrega estado
+  M1 dos_bits_mismo_bloque posiciones [1, 2]
+     enviada  100010110001101111
+     recibida 010010110001101111
+     aceptada: estado entregado degradado, dato DISTINTO al original
+  M2 sin_error posiciones []
+     enviada  100010110011011110100100
+     recibida 100010110011011110100100
+     aceptada: estado entregado no_disponible, dato igual al original
+  M2 un_bit posiciones [1]
+     enviada  100010110011011110100100
+     recibida 000010110011011110100100
+     descartada: ALERTA DE CORRUPCION, no se entrega estado
+  M2 dos_bits_mismo_bloque posiciones [1, 2]
+     enviada  100010110011011110100100
+     recibida 010010110011011110100100
+     descartada: ALERTA DE CORRUPCION, no se entrega estado
+  M3 sin_error posiciones []
+     enviada  1110000011001110000110001111
+     recibida 1110000011001110000110001111
+     aceptada: estado entregado no_disponible, dato igual al original
+  M3 un_bit posiciones [3]
+     enviada  1110000011001110000110001111
+     recibida 1100000011001110000110001111
+     corregida: estado entregado no_disponible, dato igual al original
+  M3 dos_bits_mismo_bloque posiciones [3, 5]
+     enviada  1110000011001110000110001111
+     recibida 1100100011001110000110001111
+     corregida: estado entregado degradado, dato DISTINTO al original
+  M4 sin_error posiciones []
+     enviada  111000001100111000011000111110110101001100
+     recibida 111000001100111000011000111110110101001100
+     aceptada: estado entregado no_disponible, dato igual al original
+  M4 un_bit posiciones [3]
+     enviada  111000001100111000011000111110110101001100
+     recibida 110000001100111000011000111110110101001100
+     corregida: estado entregado no_disponible, dato igual al original
+  M4 dos_bits_mismo_bloque posiciones [3, 5]
+     enviada  111000001100111000011000111110110101001100
+     recibida 110010001100111000011000111110110101001100
+     descartada: ALERTA DE CORRUPCION, no se entrega estado
