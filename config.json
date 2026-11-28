@@ -1,0 +1,22 @@
+﻿{
+  "semilla_datos": 20261128,
+  "semilla_canal": 20261129,
+  "registros": 1000,
+  "servicios": [
+    {"id": 1, "nombre": "api-autenticacion"},
+    {"id": 2, "nombre": "api-pagos"},
+    {"id": 3, "nombre": "api-catalogo"}
+  ],
+  "condiciones": [
+    {"nombre": "normal", "probabilidad": 0.75, "latencia_ms": [50, 550], "errores_pct": [0, 5.5]},
+    {"nombre": "con_problemas", "probabilidad": 0.18, "latencia_ms": [400, 2100], "errores_pct": [3, 40]},
+    {"nombre": "caida", "probabilidad": 0.07, "latencia_ms": [1800, 5000], "errores_pct": [35, 100]}
+  ],
+  "umbrales": {
+    "degradado": {"latencia_ms": 500, "errores_pct": 5},
+    "no_disponible": {"latencia_ms": 2000, "errores_pct": 50}
+  },
+  "ruido_monitor": {"factor_latencia": [0.75, 1.25], "ajuste_errores_pct": [-2, 2]},
+  "intervalo_latencia_ms": 50,
+  "experimento": {"tramas": 1000, "ber": [0, 0.001, 0.01, 0.03, 0.05]}
+}
